@@ -3,7 +3,7 @@ kind: Kustomization
 images:
 - name: ghcr.io/6cclab/homelab/homelab-mcp
   newName: ghcr.io/6cclab/homelab/homelab-mcp
-  newTag: 3aa141e2ade09ee4042edc01e992a103d1db123e
+  newTag: 660843b5e7d58c83397092383a06c54c97b6a8a6
 patches:
 - path: ./deployment.yaml
 resources:
