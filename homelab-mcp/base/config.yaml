@@ -5,3 +5,6 @@ metadata:
 data:
   LOG_LEVEL: info
   AUTH_SERVER_URL: https://oauth.apps.dev-01.6cclab.dev
+  # homelab_topology reads Proxmox here with the read-only homelab-mcp@pve!topology token
+  # (PROXMOX_TOKEN_ID / PROXMOX_TOKEN_SECRET, from the homelab-mcp Infisical project).
+  PROXMOX_URL: https://192.168.3.68:8006
