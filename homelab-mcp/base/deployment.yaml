@@ -49,6 +49,14 @@ spec:
               value: /tmp/homelab
             - name: AUTH_SERVER_URL
               value: https://oauth.apps.dev-01.6cclab.dev
+            # homelab_topology reads UniFi with unifi-mcp's key (Secret managed by
+            # 6cclab/unifi-mcp-deployment). Optional: without it the map just lacks UniFi.
+            - name: UNIFI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: unifi-mcp
+                  key: UNIFI_API_KEY
+                  optional: true
           ports:
             - containerPort: 3100
               name: http

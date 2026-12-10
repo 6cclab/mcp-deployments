@@ -74,6 +74,16 @@ rules:
       - infisicalsecrets
     verbs: ["get", "list"]
 
+  # homelab_topology: secrets and SSO per app (homelab-secret-operator, pocketid-operator)
+  - apiGroups: ["secrets.6cclab.dev"]
+    resources:
+      - homelabsecrets
+    verbs: ["get", "list"]
+  - apiGroups: ["auth.6cclab.dev"]
+    resources:
+      - pocketidforwardauths
+    verbs: ["get", "list"]
+
   # Argo Rollouts CRDs
   - apiGroups: ["argoproj.io"]
     resources:
